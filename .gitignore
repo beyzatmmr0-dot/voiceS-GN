@@ -1,0 +1,17 @@
+# Python sanal ortamı (her bilgisayarda 1_KURULUM.bat ile yeniden kurulur)
+venv/
+__pycache__/
+*.pyc
+
+# Önbellek ve geçici dosyalar
+sesler/
+video_ses/
+Hocaya_Gonder/
+*.zip
+*.tmp
+
+# Eski / yedek dosyalar
+*_eski.*
+*_yedek.*
+seslendirme.ps1
+6_SESLENDIRME.bat

@@ -1,0 +1,11 @@
+# VoiceSign - tanınacak kelimeler (her satıra bir tane)
+# Türkçe harf yazabilirsin; program otomatik çevirir (TEŞEKKÜRLER -> TESEKKURLER).
+# "BOS" = hiç işaret yapmadan durduğun an. Sistemin boş durmayı bir kelime
+# sanmaması için gerekli, silme.
+MERHABA
+TEŞEKKÜRLER
+EVET
+HAYIR
+YARDIM
+GÖRÜŞÜRÜZ
+DİĞER

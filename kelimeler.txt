@@ -1,0 +1,24 @@
+# VoiceSign - tanınacak kelimeler (her satıra bir tane)
+# Türkçe harflerle ve boşluklu yazabilirsin; klasör adları otomatik oluşur
+# (Teşekkür ederim -> TESEKKUR_EDERIM). Sesli okumada burada yazdığın hâli kullanılır.
+# Not: "Diğer" (anlamsız hareketler) sınıfı listeden çıkarıldı.
+Merhaba
+Günaydın
+Teşekkür ederim
+Rica ederim
+Lütfen
+Özür dilerim
+Evet
+Hayır
+Tamam
+Anlamadım
+Yardım
+Görüşürüz
+Ben
+Sen
+O
+Biz
+Siz
+Onlar
+Doktor
+Hasta
